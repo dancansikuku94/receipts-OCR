@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+.history/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Caches/linters/tests
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+coverage.xml
+htmlcov/
+.coverage*
+.pyre/
+.pytype/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+
+
+#Ignore windsurf AI rules
+.windsurfrules
